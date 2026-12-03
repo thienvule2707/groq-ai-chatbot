@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from ai-chatbot!")
+from ai_chatbot.cli import main
+
+__all__ = ["main"]
